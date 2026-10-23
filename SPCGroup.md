@@ -1,0 +1,16 @@
+These are people that are trusted to edit pages on this wiki:
+- EricPalmer
+- JohnWeirich
+- ROBERT W GASKELL
+- CoralieJackman
+- KristoferDrozd
+- tcampb
+- DianeLambert
+- BobGaskell
+- BMittan
+- NaruHirata
+- NickMastrodemos
+- LeilahMcCarthy
+- EricSahr
+- DalyTerik
+- KristinaLopez
