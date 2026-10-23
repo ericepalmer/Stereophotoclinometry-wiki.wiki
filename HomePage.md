@@ -58,9 +58,9 @@ This is a wiki of some of the key programs and support files for Stereophotoclin
 These are the "standard" blocks (or procedures) that can be used to do the most typical SPC tasks.
 
 - [General Procedures](General-Procedures) - Procedures to use for all objects (early version that needs more detail)
-- SPC Blocks, V3 - General Operatons
-- SPC Blocks, V2 - OSIRIS-REx Operatons
-- SPC Blocks, V1 - OSIRIS-REx Testing (F3)
+- [SPC Blocks, V3](SPC-Blocks,-V3) - General Operatons
+- [SPC Blocks, V2](SPC-Blocks,-V2) - OSIRIS-REx Operatons
+- [SPC Blocks, V1](SPC-Blocks,-V1) - OSIRIS-REx Testing (F3)
 - [Lunar_Procedures](Lunar_Procedures) - How to process LRO
   - [Lunar DTM Status](Lunar-DTM-Status) - What is the current status and holdings
 - [Mercury Procedures](Mercury-Procedures) - Procedure unique to Mercury 

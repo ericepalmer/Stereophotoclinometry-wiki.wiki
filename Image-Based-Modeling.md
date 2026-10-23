@@ -37,7 +37,7 @@ To maximize your learning in the class, I provide some information that will be 
 - Sign the Licensing Agreement.  This must be on file before the software can be distributed.  //Complete//
 - Download SPC software -- encrypted link will be sent only to class attendees
 - Compile and install SPC.  [(password will be sent via a separate email)
-  - [Installing SPC Instructions](https://oort.psi.edu/public/1a09b8/dl/spc_v3.1B2.zip](https://oort.psi.edu/public/1a09b8/dl/spc_v3.1B2.zip))(Installing-SPC-Instructions) 
+  - [Installing SPC Instructions](<https://oort.psi.edu/public/1a09b8/dl/spc_v3.1B2.zip](https://oort.psi.edu/public/1a09b8/dl/spc_v3.1B2.zip)>)(Installing-SPC-Instructions) 
 - Download sample data.  The data volume is large, so it is important to do it ahead of time. Some of the files need to be expanded and moved.
 
   - Starting directory & SPICE (600MB)
@@ -178,7 +178,7 @@ Tiling is the process of batch creating landmarks in a systamatic order around t
 ### Blocks
 We have provided some procedural blocks for different tasks.  They include some additional log and configuration that will be different from you, but the main SPC steps are the same.  Additionally, Bob has some "PROCEDURES" directory with his source code.  There are instructions there and copy/paste commands.
 
-SPC Blocks, V2
+[SPC Blocks, V2](SPC-Blocks,-V2)
 
 
 ### Let's talk about images

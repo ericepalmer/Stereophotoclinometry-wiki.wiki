@@ -454,7 +454,7 @@ We have provided some procedural blocks for different tasks.  They include some 
 
 Note:   These were crafted for the OSIRIS-REx mission to ensure that the shape model was created with known and understood procedures.  It is acceptable to deviate from them, but we wanted to have most of the work being done with established and tested procedures for consistency.  Included in these blocks are specific data tracking steps that are not needed by SPC.  They were put in so we recorded what the state was for the shape model as it progressed.  These do not have to be done.  However, many of these steps do provide a record for tracking what was done so that if there is an error, it can be identified and fixed.
 
-SPC Blocks, V2
+[SPC Blocks, V2](SPC-Blocks,-V2)
 
 
 

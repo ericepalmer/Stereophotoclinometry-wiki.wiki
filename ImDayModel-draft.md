@@ -123,7 +123,7 @@ sh run_script.b
  - Introduce [autoregister](autoregister-alt1) 
 
 
-- Notes, Day 4
+- [Notes, Day 4](Notes,-Day-4)
 
 - Iteration (continuation from yesterday)
   - Fix landmarks from the iterate
